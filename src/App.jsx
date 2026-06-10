@@ -13,8 +13,8 @@ import Documents from "./page/Documents";
 import Settings from "./page/Settings";
 import Approvals from "./page/Approvals";
 import Tsidebar from "./component/Tsidebar";
-import TeacherDashboard from "./teacher/TeacherDashboard";
-import TeacherAttendance from "./teacher/TeacherAttendance";
+import Tdashboard from "./Teacher/Tdashboard";
+import Tattendance from "./Teacher/Tattendance";
 import MyClass from "./Teacher/Myclass";
 import Assignment from "./Teacher/Assignment";
 import Exam from "./Teacher/Exam";
@@ -86,8 +86,8 @@ function App() {
         {/* TEACHER PAGES */}
         {user.role === "teacher" && (
           <>
-            {activePage === "tdashboard" && <TeacherDashboard />}
-            {activePage === "attendance" && <TeacherAttendance />}
+            {activePage === "tdashboard" && <Tdashboard />}
+            {activePage === "attendance" && <Tattendance />}
             {activePage === "myclass" && <MyClass />}
             {activePage === "assignment" && <Assignment />}
             {activePage === "exam" && <Exam />}
