@@ -13,12 +13,12 @@ import Documents from "./page/Documents";
 import Settings from "./page/Settings";
 import Approvals from "./page/Approvals";
 import Tsidebar from "./component/Tsidebar";
-import Tdashboard from "./Teacher/Tdashboard";
-import Tattendance from "./Teacher/Tattendance";
-import MyClass from "./Teacher/Myclass";
-import Assignment from "./Teacher/Assignment";
-import Exam from "./Teacher/Exam";
-import Message from "./Teacher/Message";
+import Tdashboard from "./teacher/Tdashboard";
+import Tattendance from "./teacher/Tattendance";
+import MyClass from "./teacher/Myclass";
+import Assignment from "./teacher/Assignment";
+import Exam from "./teacher/Exam";
+import Message from "./teacher/Message";
 
 function App() {
   const [user, setUser] = useState(null);
@@ -49,7 +49,7 @@ function App() {
     setActivePage("");
   };
 
-  // 🔥 LOGIN PAGE (SINGLE PAGE RULE)
+
   if (!user) {
     return <Login setUser={login} />;
   }
